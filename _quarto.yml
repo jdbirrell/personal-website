@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs # Important for GitHub Pages deployment
+
+website:
+  title: "Joshua Birrell"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+  
+format:
+  html:
+    theme: cosmo # 'cosmo', 'litera', or 'lux' give that clean academic look
+    css: styles.css
+    toc: false
